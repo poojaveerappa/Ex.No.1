@@ -1,3 +1,4 @@
+
 # EX.NO.1 – COMPREHENSIVE REPORT ON THE FUNDAMENTALS OF GENERATIVE AI AND LARGE LANGUAGE MODELS (LLMs)
 
 **Name:** POOJA V  
@@ -56,7 +57,8 @@ Foundation Models are large neural networks trained on massive datasets using de
 
 Generative AI has a growing future in healthcare, education, software development, scientific research, and entertainment. It can automate business activities, support personalized learning, and assist in drug discovery. Future developments include multimodal AI, autonomous AI agents, and smaller models that can run on mobile devices.
 
-![Generative AI Models](images/genai-models.png)
+<img width="991" height="882" alt="Screenshot 2026-12-02 083118" src="https://github.com/user-attachments/assets/ca620cdf-c315-4fdd-8780-cc40e555ea64" />
+
 
 ---
 
@@ -88,7 +90,7 @@ The Transformer architecture was introduced in the research paper **"Attention I
 
 GPT uses Transformer architecture to generate text, answer questions, and write computer programs. BERT is used for text classification, search engines, and language understanding. Encoder-decoder Transformers are commonly used in language translation and text summarization.
 
-![Transformer Architecture](images/transformer-architecture.png)
+<img width="1427" height="943" alt="Screenshot 2026-12-02 082525" src="https://github.com/user-attachments/assets/bfd190b2-ef2f-44c2-a769-9a1f4f20e688" />
 
 ---
 
@@ -150,7 +152,7 @@ Training large models involves high financial and environmental costs. Long inpu
 
 Future research focuses on efficient models, improved training techniques, optimized hardware, and responsible AI development. These improvements aim to make LLMs more accurate, affordable, and accessible.
 
-![Impact of Scaling in LLMs](images/llm-scaling.png)
+<img width="1536" height="1024" alt="fb327c92-409d-4332-a952-4761a0da9cd2" src="https://github.com/user-attachments/assets/d33ed617-410d-4713-bbea-e4d1fcb17dfc" />
 
 ---
 
